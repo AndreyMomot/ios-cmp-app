@@ -1,11 +1,11 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.9
 import PackageDescription
 
 let package = Package(
     name: "ConsentViewController",
     platforms: [
-        .iOS(.v10),
-        .tvOS(.v10)
+        .iOS(.v16),
+        .tvOS(.v16)
     ],
     products: [
         .library(
