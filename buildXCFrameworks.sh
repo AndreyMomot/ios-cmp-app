@@ -5,7 +5,7 @@ assert_success() {
     local process_name="$1"
     if [ "$status" -ne 0 ]; then
         echo "$process_name failed. Check ./build/build.log for more info."
-        exit status
+        exit $status
     fi
 }
 
@@ -36,10 +36,6 @@ archive "_Pods.xcodeproj" "ConsentViewController-iOS" "generic/platform=iOS" "./
 
 archive "_Pods.xcodeproj" "ConsentViewController-iOS" "generic/platform=iOS Simulator" "./build/ConsentViewController-iOS.framework-iphonesimulator.xcarchive"
 
-archive "_Pods.xcodeproj" "ConsentViewController-tvOS" "generic/platform=tvOS Simulator" "./build/ConsentViewController-tvOS.framework-tvossimulator.xcarchive"
-
-archive "_Pods.xcodeproj" "ConsentViewController-tvOS" "generic/platform=tvOS" "./build/ConsentViewController-tvOS.framework.xcarchive"
-
 rm -r ./XCFramework/ConsentViewController.xcframework &> ./build/build.log 2>&1
 rm -r ./XCFramework/ConsentViewController.xcframework.zip &> ./build/build.log 2>&1
 
@@ -49,8 +45,6 @@ printf "Creating XCFrameworks"
 xcodebuild -create-xcframework \
     -framework './build/ConsentViewController-iOS.framework-iphonesimulator.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
     -framework './build/ConsentViewController-iOS.framework-iOS.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
-    -framework './build/ConsentViewController-tvOS.framework-tvossimulator.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
-    -framework './build/ConsentViewController-tvOS.framework-tvOS.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
     -output './XCFramework/ConsentViewController.xcframework' &> ./build/build.log 2>&1
 
 echo "✅"
@@ -68,10 +62,6 @@ archive "ConsentViewController.xcodeproj" "SPMConsentViewController-iOS" "generi
 
 archive "ConsentViewController.xcodeproj" "SPMConsentViewController-iOS" "generic/platform=iOS Simulator" "./build/SPM/ConsentViewController-iOS-simulator"
 
-archive "ConsentViewController.xcodeproj" "SPMConsentViewController-tvOS" "generic/platform=tvOS" "./build/SPM/ConsentViewController-tvOS"
-
-archive "ConsentViewController.xcodeproj" "SPMConsentViewController-tvOS" "generic/platform=tvOS Simulator" "./build/SPM/ConsentViewController-tvOS-simulator"
-
 echo "Archiving succeeded."
 printf "Creating XCFrameworks"
 
@@ -81,8 +71,6 @@ rm -r ./XCFramework/SPM/ConsentViewController.xcframework.zip &> ./build/build.l
 xcodebuild -create-xcframework \
     -framework './build/SPM/ConsentViewController-iOS.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
     -framework './build/SPM/ConsentViewController-iOS-simulator.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
-    -framework './build/SPM/ConsentViewController-tvOS.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
-    -framework './build/SPM/ConsentViewController-tvOS-simulator.xcarchive/Products/Library/Frameworks/ConsentViewController.framework' \
     -output './XCFramework/SPM/ConsentViewController.xcframework' &> ./build/build.log 2>&1
 
 echo "✅"

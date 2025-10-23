@@ -1,0 +1,5 @@
+/Users/andrii.momot@m10s.io/forked-ios-cmp-app/Example/Pods/../../ConsentViewController/Assets/images/Barcode.png
+/Users/andrii.momot@m10s.io/forked-ios-cmp-app/Example/Pods/../../ConsentViewController/Assets/images/SP_Icon.png
+/Users/andrii.momot@m10s.io/forked-ios-cmp-app/Example/Pods/../../ConsentViewController/Assets/javascript/jest.config.json
+/Users/andrii.momot@m10s.io/forked-ios-cmp-app/Example/Pods/../../ConsentViewController/Assets/javascript/SPJSReceiver.js
+/Users/andrii.momot@m10s.io/forked-ios-cmp-app/Example/Pods/../../ConsentViewController/Assets/javascript/SPJSReceiver.spec.js

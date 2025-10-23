@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/ConsentViewController-Swift.h</key>
 		<data>
-		JTXWWlEoHt8cRo+77ZYlD12kdTE=
+		+iLK7aUV1Ez6uP+9iw325GHDE7E=
 		</data>
 		<key>Headers/ConsentViewController-iOS-umbrella.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wkXbTo4o5K3Xa5ee+K48TzQz+Js=
+		w+bzX4Ip60obsftaZj5c9ZmgD4M=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		effzCgDVcUaPwiK0ucpvfAx4C58=
+		5e8MlN1EhE/6TWi2oZv9pIcdSpU=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		JxJQFhkh8gDhN0p+pVbFTIDMyTg=
+		me9pW6uU/AghGlh0vto5YwzvKnc=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2d5p/v9rfHU+ExukcndSwyTF38k=
+		EMTOBs5zZo13dVUCwFPpHmWvaN8=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		JxJQFhkh8gDhN0p+pVbFTIDMyTg=
+		me9pW6uU/AghGlh0vto5YwzvKnc=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		KGdv4qFplHvKFnKysl9uEVEuEWQ=
+		7+JPPayRP5OOswNBta4PDLaeQxw=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		effzCgDVcUaPwiK0ucpvfAx4C58=
+		5e8MlN1EhE/6TWi2oZv9pIcdSpU=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		C77LbVUiEniIlxNJsrDJKiUXPTU=
+		8um6IQ9RsUWlxndjqxA+xWcbqJI=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gSTRHIg9vFTftzPW5DCraWHC22M=
+		Iw3Jy7TM5bp3yM+1LFgvGEd5IBE=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		C77LbVUiEniIlxNJsrDJKiUXPTU=
+		8um6IQ9RsUWlxndjqxA+xWcbqJI=
 		</data>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yUModagZwvI8A1etxaV2XmdENik=
+		auzdof/OQE/LovlW8FmcYa2PwiI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,11 +67,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			JTXWWlEoHt8cRo+77ZYlD12kdTE=
+			+iLK7aUV1Ez6uP+9iw325GHDE7E=
 			</data>
 			<key>hash2</key>
 			<data>
-			g+ZqU1WvkzSwPlF88nz7V/s9CWRduh3XWjR2DOyVNHA=
+			G93jw5Rvb7Nie48Th2f+vrok757yjHX6MAcTrcfRDio=
 			</data>
 		</dict>
 		<key>Headers/ConsentViewController-iOS-umbrella.h</key>
@@ -89,110 +89,110 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			effzCgDVcUaPwiK0ucpvfAx4C58=
+			5e8MlN1EhE/6TWi2oZv9pIcdSpU=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ae1ZoDJrv5CJKfx6x8Z1xCCsrt9eY6RAJ9m3RfuIoQ0=
+			+teIXFVk/1aX+f2wF1s/FP6WKXPUB+46C+nfSqYSR98=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JxJQFhkh8gDhN0p+pVbFTIDMyTg=
+			me9pW6uU/AghGlh0vto5YwzvKnc=
 			</data>
 			<key>hash2</key>
 			<data>
-			VCf9BCtbGWmuIJ9s/XkWLkMFWCvCDB7V0kSw/ualNZ4=
+			k9ywCGb5cnMSgoy8tOlBsrIp23bOXLvMCnR/4Bb7jRc=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			2d5p/v9rfHU+ExukcndSwyTF38k=
+			EMTOBs5zZo13dVUCwFPpHmWvaN8=
 			</data>
 			<key>hash2</key>
 			<data>
-			HdkfOqSSLVG90hlBJkpzG7BVZtmWnwRmdihh++TI6io=
+			qrRDB/FzZiEBly8eykvrAwoBBTexiUsLq8NLQmA4DCY=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JxJQFhkh8gDhN0p+pVbFTIDMyTg=
+			me9pW6uU/AghGlh0vto5YwzvKnc=
 			</data>
 			<key>hash2</key>
 			<data>
-			VCf9BCtbGWmuIJ9s/XkWLkMFWCvCDB7V0kSw/ualNZ4=
+			k9ywCGb5cnMSgoy8tOlBsrIp23bOXLvMCnR/4Bb7jRc=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			KGdv4qFplHvKFnKysl9uEVEuEWQ=
+			7+JPPayRP5OOswNBta4PDLaeQxw=
 			</data>
 			<key>hash2</key>
 			<data>
-			qL4ExcHTTScLScu+Guqy3Jed6khgcNac15xefD8ASs8=
+			BJ8vI8vTcATUZJWKjUcBZWjG7NqlPu+5lNVoNPd/w2s=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			effzCgDVcUaPwiK0ucpvfAx4C58=
+			5e8MlN1EhE/6TWi2oZv9pIcdSpU=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ae1ZoDJrv5CJKfx6x8Z1xCCsrt9eY6RAJ9m3RfuIoQ0=
+			+teIXFVk/1aX+f2wF1s/FP6WKXPUB+46C+nfSqYSR98=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			C77LbVUiEniIlxNJsrDJKiUXPTU=
+			8um6IQ9RsUWlxndjqxA+xWcbqJI=
 			</data>
 			<key>hash2</key>
 			<data>
-			J/YG+hT/KYvytJq2AQXXVP4zdpVTJ5neilmFKiDXxEI=
+			9rvRdY+p7h+kZHjQO+iUBZYaxZfgaJTlniuOjrM+hVY=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			gSTRHIg9vFTftzPW5DCraWHC22M=
+			Iw3Jy7TM5bp3yM+1LFgvGEd5IBE=
 			</data>
 			<key>hash2</key>
 			<data>
-			xyus9RnA7Y6saiqMB5wMAj07YA1vZe/Fnd32eIare1Y=
+			B1l+YDEtIFCUftAvxMcs3ucJ4Z9Mp3s35GtJbtBYBQE=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			C77LbVUiEniIlxNJsrDJKiUXPTU=
+			8um6IQ9RsUWlxndjqxA+xWcbqJI=
 			</data>
 			<key>hash2</key>
 			<data>
-			J/YG+hT/KYvytJq2AQXXVP4zdpVTJ5neilmFKiDXxEI=
+			9rvRdY+p7h+kZHjQO+iUBZYaxZfgaJTlniuOjrM+hVY=
 			</data>
 		</dict>
 		<key>Modules/ConsentViewController.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			yUModagZwvI8A1etxaV2XmdENik=
+			auzdof/OQE/LovlW8FmcYa2PwiI=
 			</data>
 			<key>hash2</key>
 			<data>
-			gjVwKeXSp8s3salLwJ03iGDYJrGKFz7/Nnt0KURaP1w=
+			k/+5cQI3d4tEdXFreJtHLr6gh+8zEpnCjN95LcBJnaw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
